@@ -1,6 +1,4 @@
-Welcome to the sardana-marte-test wiki!
-
-Create a Marte config file using Sardana MacroExecutor:
+Proof of concept: using Sardana macroexecutor for MARTe configuration files creation
 
 Given that Marte configuration files have some similarities between them, it could be interesting to have tools for automating the process of creating MARTe configuration files. The [macroexecutor](https://sardana-controls.org/users/taurus/macroexecutor.html) GUI from Sardana  is an available tool that can simplify the process MARTE configuration files creation. 
 
