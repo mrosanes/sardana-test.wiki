@@ -61,6 +61,6 @@ macroexecutor
 
 ![marte_create_cfg_file](/uploads/e8b3a5418d93f15fc093b58b436eeffb/marte_create_cfg_file.jpeg)  
 
-The [martescfg.txt.txt](/uploads/53236c17ffbd194f7df525bc0fdb4111/martescfg.txt.txt) has been created with the macroexecutor marteconfig sardana macro.
+The [martescfg.txt]() has been created with the macroexecutor marteconfig sardana macro.
 
 For this concrete macro (marteconfig), the JSON format has been used.  
