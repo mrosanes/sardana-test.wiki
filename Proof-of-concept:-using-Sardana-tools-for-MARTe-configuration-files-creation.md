@@ -59,7 +59,7 @@ macroexecutor
 
 8. The Sardana configuration is now all done. Now from inside the macroexecutor (see attached image), navigate to the **marteconfig** macro and create a configuration by duplicating nodes, adding new nodes, etc. Once you're done press the play button from the GUI and the MARTe configuration file will be created. You can then refine the Marte configuration created file manually if needed.
 
-[[/images/image.ext|marte_create_cfg_file.jpeg]]
+[[/images/marte_create_cfg_file.jpeg| marte_create_cfg_file]]
 
 The [martescfg.txt]() has been created with the macroexecutor marteconfig sardana macro.
 
